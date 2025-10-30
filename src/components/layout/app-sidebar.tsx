@@ -11,6 +11,7 @@ import {
 import { AppLogo } from '@/components/icons';
 import { LayoutDashboard, FileText, Settings } from 'lucide-react';
 import { usePathname } from 'next/navigation';
+import Link from 'next/link';
 
 export function AppSidebar() {
   const pathname = usePathname();
@@ -26,34 +27,46 @@ export function AppSidebar() {
       <SidebarContent>
         <SidebarMenu>
           <SidebarMenuItem>
-            <SidebarMenuButton
-              href="/"
-              isActive={pathname === '/'}
-              tooltip="Dashboard"
-            >
-              <LayoutDashboard />
-              Dashboard
-            </SidebarMenuButton>
+            <Link href="/" legacyBehavior passHref>
+              <SidebarMenuButton
+                asChild
+                isActive={pathname === '/'}
+                tooltip="Dashboard"
+              >
+                <a>
+                  <LayoutDashboard />
+                  <span>Dashboard</span>
+                </a>
+              </SidebarMenuButton>
+            </Link>
           </SidebarMenuItem>
           <SidebarMenuItem>
-            <SidebarMenuButton
-              href="/reports"
-              isActive={pathname === '/reports'}
-              tooltip="Reports"
-            >
-              <FileText />
-              Reports
-            </SidebarMenuButton>
+            <Link href="/reports" legacyBehavior passHref>
+              <SidebarMenuButton
+                asChild
+                isActive={pathname === '/reports'}
+                tooltip="Reports"
+              >
+                <a>
+                  <FileText />
+                  <span>Reports</span>
+                </a>
+              </SidebarMenuButton>
+            </Link>
           </SidebarMenuItem>
           <SidebarMenuItem>
-            <SidebarMenuButton
-              href="/settings"
-              isActive={pathname === '/settings'}
-              tooltip="Settings"
-            >
-              <Settings />
-              Settings
-            </SidebarMenuButton>
+            <Link href="/settings" legacyBehavior passHref>
+              <SidebarMenuButton
+                asChild
+                isActive={pathname === '/settings'}
+                tooltip="Settings"
+              >
+                <a>
+                  <Settings />
+                  <span>Settings</span>
+                </a>
+              </SidebarMenuButton>
+            </Link>
           </SidebarMenuItem>
         </SidebarMenu>
       </SidebarContent>
