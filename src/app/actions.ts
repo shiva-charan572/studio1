@@ -26,6 +26,11 @@ export async function analyzeCctvFeed(
         metadata.licensePlateNumber = `UKN-${Math.random().toString(36).substring(2, 8).toUpperCase()}`;
     }
 
+    // If AI can't determine timestamp, use current time.
+    if (metadata.timestamp.toLowerCase() === 'unknown') {
+        metadata.timestamp = new Date().toISOString();
+    }
+
     // Mock some data to increase chance of violation detection for demo purposes
     const speed = Math.random() > 0.5 ? 120 : 60; // 50% chance of speeding
     const redLightRunning = Math.random() > 0.7; // 30% chance of running red light
