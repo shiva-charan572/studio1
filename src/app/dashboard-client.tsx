@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Header } from "@/components/header";
 import { CCTVFeedCard } from "@/components/dashboard/cctv-feed-card";
 import { ViolationAlertsCard } from "@/components/dashboard/violation-alerts-card";
@@ -19,13 +19,24 @@ export default function DashboardClient({ initialFeeds }: DashboardClientProps) 
   const [loadingFeeds, setLoadingFeeds] = useState<Record<string, boolean>>({});
   const { toast } = useToast();
 
+  useEffect(() => {
+    const storedIncidents = localStorage.getItem("incidents");
+    if (storedIncidents) {
+      setIncidents(JSON.parse(storedIncidents));
+    }
+  }, []);
+
   const handleAnalyze = async (feed: CCTVFeed) => {
     setLoadingFeeds((prev) => ({ ...prev, [feed.id]: true }));
     try {
       const result = await analyzeCctvFeed(feed.imageUrl);
       if (result.violation.violationDetected) {
         const newIncident = { ...result, id: crypto.randomUUID() };
-        setIncidents((prev) => [newIncident, ...prev]);
+        setIncidents((prev) => {
+          const updatedIncidents = [newIncident, ...prev];
+          localStorage.setItem("incidents", JSON.stringify(updatedIncidents));
+          return updatedIncidents;
+        });
         toast({
           title: "Violation Detected!",
           description: `License Plate: ${newIncident.metadata.licensePlateNumber}`,
