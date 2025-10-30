@@ -37,10 +37,9 @@ export function AppSidebar() {
           </SidebarMenuItem>
           <SidebarMenuItem>
             <SidebarMenuButton
-              href="#"
+              href="/reports"
               isActive={pathname === '/reports'}
               tooltip="Reports"
-              aria-disabled="true"
             >
               <FileText />
               Reports
@@ -48,10 +47,9 @@ export function AppSidebar() {
           </SidebarMenuItem>
           <SidebarMenuItem>
             <SidebarMenuButton
-              href="#"
+              href="/settings"
               isActive={pathname === '/settings'}
               tooltip="Settings"
-              aria-disabled="true"
             >
               <Settings />
               Settings
