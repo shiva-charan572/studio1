@@ -1,14 +1,14 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { Badge } from "@/components/ui/badge";
-import { AlertCircle, Gauge, GitBranch, TrafficSignal, ShieldAlert } from "lucide-react";
+import { AlertCircle, Gauge, GitBranch, TrafficCone, ShieldAlert } from "lucide-react";
 import type { Incident } from "@/lib/types";
 import { formatDistanceToNow } from "date-fns";
 
 const violationIcons: { [key: string]: React.ReactNode } = {
   speeding: <Gauge className="h-4 w-4" />,
   "lane departure": <GitBranch className="h-4 w-4" />,
-  "running red light": <TrafficSignal className="h-4 w-4" />,
+  "running red light": <TrafficCone className="h-4 w-4" />,
   default: <AlertCircle className="h-4 w-4" />,
 };
 
