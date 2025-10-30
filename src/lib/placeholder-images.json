@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "cctv-1",
+      "description": "Daylight traffic on a multi-lane highway.",
+      "imageUrl": "https://images.unsplash.com/photo-1718635753137-1cef790cbd44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoaWdod2F5JTIwdHJhZmZpY3xlbnwwfHx8fDE3NjE4NTEzMTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "highway traffic"
+    },
+    {
+      "id": "cctv-2",
+      "description": "City intersection with traffic lights.",
+      "imageUrl": "https://images.unsplash.com/photo-1691731135786-62f30bdd0ffa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjaXR5JTIwaW50ZXJzZWN0aW9ufGVufDB8fHx8MTc2MTg1MTMxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city intersection"
+    },
+    {
+      "id": "cctv-3",
+      "description": "Night view of a street with car headlights.",
+      "imageUrl": "https://images.unsplash.com/photo-1531581147762-5961e6e2e6b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxuaWdodCUyMHN0cmVldHxlbnwwfHx8fDE3NjE4NTEzMTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "night street"
+    },
+    {
+      "id": "cctv-4",
+      "description": "Close-up of a truck on the road.",
+      "imageUrl": "https://images.unsplash.com/photo-1568273150189-41f2f27338d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0cnVjayUyMHJvYWR8ZW58MHx8fHwxNzYxODUxMzEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "truck road"
+    }
+  ]
 }
