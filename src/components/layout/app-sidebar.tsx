@@ -27,44 +27,44 @@ export function AppSidebar() {
       <SidebarContent>
         <SidebarMenu>
           <SidebarMenuItem>
-            <Link href="/" legacyBehavior passHref>
+            <Link href="/" passHref>
               <SidebarMenuButton
                 asChild
                 isActive={pathname === '/'}
                 tooltip="Dashboard"
               >
-                <a>
+                <div>
                   <LayoutDashboard />
                   <span>Dashboard</span>
-                </a>
+                </div>
               </SidebarMenuButton>
             </Link>
           </SidebarMenuItem>
           <SidebarMenuItem>
-            <Link href="/reports" legacyBehavior passHref>
+            <Link href="/reports" passHref>
               <SidebarMenuButton
                 asChild
                 isActive={pathname === '/reports'}
                 tooltip="Reports"
               >
-                <a>
+                <div>
                   <FileText />
                   <span>Reports</span>
-                </a>
+                </div>
               </SidebarMenuButton>
             </Link>
           </SidebarMenuItem>
           <SidebarMenuItem>
-            <Link href="/settings" legacyBehavior passHref>
+            <Link href="/settings" passHref>
               <SidebarMenuButton
                 asChild
                 isActive={pathname === '/settings'}
                 tooltip="Settings"
               >
-                <a>
+                <div>
                   <Settings />
                   <span>Settings</span>
-                </a>
+                </div>
               </SidebarMenuButton>
             </Link>
           </SidebarMenuItem>
